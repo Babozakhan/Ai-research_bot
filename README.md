@@ -1,68 +1,59 @@
-## **Pro Research AI: Premium Academic Engine**
+# Pro Research AI — Academic Research Bot
 
-### **📜 Overview**
+Academic research assistant that synthesises Wikipedia content with user-uploaded documents (PDF, DOCX, TXT) into a structured, multi-page PDF manuscript with cover page, table of contents and auto-generated bibliography.
 
-**Pro Research AI** is a high-fidelity academic tool designed to automate the synthesis of research into professional manuscripts. Unlike basic generators, it mimics the structure of a formal academic paper, integrating live web data with user-provided documents to produce structured, multi-page assignments in seconds.
+**▶ Try it:** https://nexoraailabs.netlify.app/demos/ai-research-bot/
 
----
+Built by [Shahab Ullah Khattak](https://github.com/shahabk10) · [Nexora AI](https://nexoraailabs.netlify.app/)
 
-### **🚀 Key Features**
+## Features
 
-* **🔍 Multi-Source Synthesis:** Simultaneously scans **Wikipedia** and parses **uploaded files** (PDF, DOCX, TXT) to build a unified context.
-* **📑 Multi-Page PDF Formatting:** Generates high-resolution PDFs including a **Professional Cover Page**, **Table of Contents**, and **Structured Sections** (2.1, 2.2, etc.).
-* **🎭 Academic Tone Selection:** Allows users to shift the linguistic complexity between **Basic**, **Professional**, and **Deep Research** levels.
-* **📚 Auto-Bibliography:** Automatically generates citations and a bibliography section at the end of every report to maintain academic integrity.
-* **✨ Glassmorphism UI:** A modern, high-contrast interface designed for maximum readability and a premium user experiences.
+- Multi-source synthesis: Wikipedia + uploaded PDF/DOCX/TXT
+- Formatted PDF output: cover page, TOC, numbered sections
+- Selectable academic tone: Basic / Professional / Deep Research
+- Automatic citations and bibliography
+- Glassmorphism Streamlit UI
 
----
+## Tech stack
 
-### **⚙️ How It Works**
+- Python 3.10+
+- Streamlit (web UI)
+- See `requirements.txt` for the full dependency list
 
-1. **Input & Context:** Enter your research topic and upload supporting lecture notes or textbooks in the sidebar.
-2. **Autonomous Extraction:** The engine fetches structured data from global academic databases and merges it with your uploaded files.
-3. **Drafting & Hierarchy:** The AI organizes the data into a logical flow—starting from an Executive Summary to deep technical analysis.
-4. **Download:** Export the finalized manuscript as a print-ready PDF with professional typography and layout.
+## Run locally
 
----
+```bash
+git clone https://github.com/shahabk10/Ai-research_bot.git
+cd Ai-research_bot
+python -m venv .venv
+# Windows: .venv\Scripts\activate   |   macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run app.py
+```
 
-### **🛠️ Tech Stack**
+## Project structure
 
-* **Frontend:** **Streamlit** (Advanced Custom CSS & Glassmorphism)
-* **Research Engine:** **Wikipedia-API** & **Contextual Document Parsing**
-* **Document Processing:** **fpdf2** (Binary PDF Generation) & **PyPDF2**
-* **Animations:** **Lottie** (JSON-based vector animations)
-* **Deployment:** **Streamlit Cloud** / **GitHub**
+```
+Ai-research_bot/
+├── app.py
+├── requirements.txt
+├── src/
+│   └── __init__.py
+├── tests/
+│   └── test_smoke.py
+├── .gitignore
+└── README.md
+```
 
----
+## Tests
 
-### **📸 User Interface Preview**
+```bash
+pip install pytest
+pytest -q
+```
 
-* **Clean Sidebar:** For file uploads and tone adjustments.
-* **Dynamic Chat:** Real-time feedback as the AI compiles your research.
-* **Download Hub:** Instant access to the generated `.pdf` file.
 
-Would you like me to update the README file in your GitHub repository with this revised documentation?
 
-## 📦 Installation (Run Locally)
+## Author
 
-If you want to run this tool on your own machine:
-
-1.  **Clone the repository:**
-    ```bash
-    git clone [https://github.com/shahabk10/ai-research-agent.git](https://github.com/shahabk10/ai-resarch-agent.git)
-    ```
-2.  **Install requirements:**
-    ```bash
-    pip install -r requirements.txt
-    ```
-3.  **Run the app:**
-    ```bash
-    streamlit run app.py
-    ```
-
----
-
-## 🤝 Contact
-Developed by **Shahab Ullah Khattak**. For queries or custom AI agents, feel free to reach out!
-
----
+Shahab Ullah Khattak — AI Engineer, Islamabad, Pakistan · [GitHub](https://github.com/shahabk10) · [Nexora AI](https://nexoraailabs.netlify.app/)
